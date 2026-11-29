@@ -1,10 +1,10 @@
 {
-  "time": 1769904000009,
+  "time": 1793462400008,
   "label": "孤胆枪手2：传奇",
   "pkgname": "com.sigmateam.alienshooter2",
   "publisher": "8Floor Games",
-  "vername": "2.7.2",
-  "vercode": 272,
+  "vername": "2.7.5",
+  "vercode": 275,
   "gms":1,
   "install":2,
   "source":1,
@@ -14,23 +14,23 @@
   "tags": ["中文","射击","支持手柄"],
   "info": "<font color=\"#ff0000\">孤胆枪手</font>手机版最强作。<br><br>完善了手机用户的体验，将PC版10～30才能打完的关卡，分解为了3～5分钟的小段。<br<br>PS：装备图纸收集合成，太肝了，请做好心理准备。",
   "faqs": {
-    "中文支持":"进入游戏后，点击左上角【齿轮】图标，选择【Game】-->【Chinese】，重启游戏即可生效"
+    "<font color=\"#ff\">MOD功能介绍</font>":  "<font color=\"#ff0000\">进入游戏后，点击左上角【齿轮】图标，选择【Game】-->【Chinese】，重启游戏即可切换为中文</font><br><br>【可选菜单】玩家生命、速度、幸运、枪械、僚机等十几项参数<br><br>【备注】升级武器时，一定要关闭武器强化功能，否则升级后武器伤害不升反降！！！"
   },
   "downloads": [
     {
-      "host": "网盘分享【射击 ➡ 街机】",
+      "host": "夸克网盘：射击 ➡ 街机",
+      "url": "https://pan.quark.cn/s/13953f88ad16"
+    },{
+      "host": "小飞机网盘：射击 ➡ 街机",
       "url": "https://share.feijipan.com/s/QMHuh4gc"
     }
   ],
   "mods": [
     {
       "name": "上帝模式",
-      "descs": [
-        "【可选菜单】玩家生命、速度、幸运、枪械、僚机等十几项参数"
-      ],
       "pkgname": "com.sigmateam.alienshooter2.gm64",
       "targetvc":"*",
-      "vercode": 5
+      "vercode": 6
     }
   ],
   "s1": [512, 1024, 2048],
