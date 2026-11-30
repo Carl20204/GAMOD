@@ -6,8 +6,8 @@
   "vercode": 305,
   "min_sdk_version": 24,
   "target_sdk_version": 29,
-  "md5": "689EE8348BF1935D488C37DF5965C5E4",
-  "size": 4210203,
+  "md5": "4708AD4AA1D38FE38E44E518F2E7BFF0",
+  "size": 4210194,
   "logs": {
     "en": "支持lineageOS安卓17\n\nUI优化\n\n网络连接优化，更换Github代理\n\n缓存管理优化\n\n镜像安装模式优化",
     "zh": "支持lineageOS安卓17\n\nUI优化\n\n网络连接优化，更换Github代理\n\n缓存管理优化\n\n镜像安装模式优化"
