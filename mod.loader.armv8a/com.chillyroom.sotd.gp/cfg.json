@@ -1,9 +1,9 @@
 {
-  "time": 1761004800028,
+  "time": 1796227200018,
   "label": "深渊之影：国际版",
   "pkgname": "com.chillyroom.sotd.gp",
-  "vername": "1.1.8",
-  "vercode": 84,
+  "vername": "1.1.9",
+  "vercode": 90,
   "publisher": "凉屋（ChillyRoom）",
   "gms":1,
   "install":2,
@@ -31,7 +31,7 @@
       "name": "上帝模式",
       "pkgname": "com.chillyroom.sotd.gp.gm64",
       "targetvc":"*",
-      "vercode": 6
+      "vercode": 7
     }
   ],
   "s1": [512, 1024, 2048],
