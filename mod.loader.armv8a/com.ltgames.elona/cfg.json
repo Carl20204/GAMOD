@@ -1,0 +1,27 @@
+{
+  "time": 1790985600008,
+  "label": "伊洛纳",
+  "pkgname": "com.ltgames.elona",
+  "publisher": "雷霆",
+  "vername": "1.1.42",
+  "vercode": 49,
+  "gms":1,
+  "install":1,
+  "source":5,
+  "extra":0,
+  "mod_tvc":1,
+  "tags": ["中文","肉鸽","角色扮演"],
+  "mod": true,
+  "info": "肉鸽+角色扮演",
+  "mods": [
+    {
+      "name": "上帝模式",
+      "descs": [
+        "懂得都懂"
+      ],
+      "pkgname": "com.ltgames.elona.gm64",
+      "targetvc":"*",
+      "vercode": 17
+    }
+  ]
+}

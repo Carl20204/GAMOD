@@ -2544,7 +2544,13 @@
 		"mtime": 1767571200000,
 		"pkg": "zombie.survival.dead.shooting",
 		"time": 1764028800000
+	},
+	{
+		"label": "伊洛纳",
+		"pkg": "com.ltgames.elona",
+		"time": 1790985600007,
+		"mtime": 1790985600007
 	}
 	],
-	"time": 1796359163380
+	"time": 1796395887350
 }
