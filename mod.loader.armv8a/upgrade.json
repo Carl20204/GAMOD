@@ -1,16 +1,16 @@
 {
-  "vername": "3.0.5",
+  "vername": "3.0.6",
   "urls": [
     "https://github.com/Carl20204/GAMOD/raw/master/mod.loader.armv8a.apk"
   ],
-  "vercode": 305,
+  "vercode": 306,
   "min_sdk_version": 24,
   "target_sdk_version": 29,
-  "md5": "4708AD4AA1D38FE38E44E518F2E7BFF0",
-  "size": 4210194,
+  "md5": "7D67CB9679A1D7C736767E3C4DF9CA55",
+  "size": 4209607,
   "logs": {
-    "en": "支持lineageOS安卓17\n\nUI优化\n\n网络连接优化，更换Github代理\n\n缓存管理优化\n\n镜像安装模式优化",
-    "zh": "支持lineageOS安卓17\n\nUI优化\n\n网络连接优化，更换Github代理\n\n缓存管理优化\n\n镜像安装模式优化"
+    "en": "新增实验室功能：无卡模式\n\n修复Github代理下载MOD异常问题\n\n支持lineageOS安卓17\n\nUI优化\n\n网络连接优化，更换Github代理\n\n缓存管理优化\n\n镜像安装模式优化",
+    "zh": "新增实验室功能：无卡模式\n\n修复Github代理下载MOD异常问题\n\n支持lineageOS安卓17\n\nUI优化\n\n网络连接优化，更换Github代理\n\n缓存管理优化\n\n镜像安装模式优化"
   },
   "i": false
 }
