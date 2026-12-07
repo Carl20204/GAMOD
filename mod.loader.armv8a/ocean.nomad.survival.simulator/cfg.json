@@ -1,10 +1,10 @@
 {
-  "time": 1788912000009,
+  "time": 1796227200008,
   "label": "木筏生存：海洋游牧",
   "pkgname": "ocean.nomad.survival.simulator",
   "publisher": "Survival Games Ltd",
-  "vername": "2.10.1",
-  "vercode": 310,
+  "vername": "2.11.0",
+  "vercode": 313,
   "gms":2,
   "install":2,
   "source":1,
