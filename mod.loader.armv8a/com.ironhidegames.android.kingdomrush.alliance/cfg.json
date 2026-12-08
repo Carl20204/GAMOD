@@ -1,52 +1,40 @@
 {
-  "gms": 2,
-  "info": "全新的龙之战战役现已上线\u003cbr\u003e龙族领域遭受围攻！\u003cbr\u003e远古巨龙偷走了女王最后的龙蛋。\u003cbr\u003e飞入禁忌天空，对抗腐化的龙族，并迎战利尼维亚有史以来最大的敌人！\u003cbr\u003e\u003cbr\u003eDLC【大圣游记】\u003cbr\u003e孙悟空主题关卡、敌人及防御塔，包含三条支线战役，融合西游文化元素，如牛魔王、铁扇公主等BOSS战\u003cbr\u003e\u003cbr\u003eDLC【古老的饥饿】迷你战役\u003cbr\u003e·三张新地图，最终关卡含动态地形变化的BOSS战\u003cbr\u003e·英雄绿龙及防御塔沼泽隐士（减速+吞噬）\u003cbr\u003e·BOSS三头蛇可复活\u003cbr\u003e\u003cbr\u003eDLC【不灭之怒】迷你战役\u003cbr\u003e·防御塔暮光长弓手（超远程+召唤小兵）及英雄骨龙",
+  "time": 1796227200008,
   "label": "王国保卫战5：联盟",
-  "time": 1773273600008,
-  "lastProm": 0,
-  "lastRec": 0,
+  "pkgname": "com.ironhidegames.android.kingdomrush.alliance",
+  "vername": "7.00.78",
+  "vercode": 70007800,
+  "publisher": "Ironhide Games",
+  "gms":2,
+  "install":2,
+  "source":4,
+  "mod_tvc":1,
+  "extra":0,
+  "signmd5":"6A33E31F7F9DB114C0EEB326624F307E",
+  "tags": ["中文","塔防","付费版","6.99$"],
+  "info": "5个新关卡：踏上云霄，在龙之国度展开一场大战吧！<br>15种新敌人：能够进化为更强形态的龙人大军，挑战你的实力！<br>3名BOSS：威猛的古代之龙，每一战都是对策略的重大考验。<br>1位新英雄：奥利昂——世间罕见，由烈阳铸成的光耀之龙。<br>1座新防御塔：龙之孵育所——号令幼龙投入战场的凶悍龙母。<br>7项新成就：制霸这片天空，赢取荣耀吧！<br><br>全新的龙之战战役现已上线<br>龙族领域遭受围攻！<br>远古巨龙偷走了女王最后的龙蛋。<br>飞入禁忌天空，对抗腐化的龙族，并迎战利尼维亚有史以来最大的敌人！<br><br>DLC【大圣游记】<br>孙悟空主题关卡、敌人及防御塔，包含三条支线战役，融合西游文化元素，如牛魔王、铁扇公主等BOSS战<br><br>DLC【古老的饥饿】迷你战役<br>·三张新地图，最终关卡含动态地形变化的BOSS战<br>·英雄绿龙及防御塔沼泽隐士（减速+吞噬）<br>·BOSS三头蛇可复活<br><br>DLC【不灭之怒】迷你战役<br>·防御塔暮光长弓手（超远程+召唤小兵）及英雄骨龙",
+  "faqs": {
+    "<font color=\"#ff\">MOD功能介绍</font>":  "【可选菜单】游戏加速、加金币、加钻石、解锁英雄、防御塔、调整英雄、防御塔技能CD"
+  },
+  "downloads": [
+    {
+      "host": "夸克网盘：塔防 ➡ 王国保卫战",
+      "url": "https://pan.quark.cn/s/13953f88ad16"
+    },{
+      "host": "小飞机网盘：塔防 ➡ 王国保卫战",
+      "url": "https://share.feijipan.com/s/QMHuh4gc"
+    }
+  ],
   "mod": true,
   "mods": [
     {
-      "descs": [
-        "【可选菜单】可手动加金币、钻石、解锁英雄、防御塔、调整英雄、防御塔技能CD"
-      ],
       "name": "上帝模式",
       "pkgname": "com.ironhidegames.android.kingdomrush.alliance.gm64",
-      "sandbox": 155,
-      "targetvc": "*",
-      "vercode": 4
+      "targetvc":"*",
+      "vercode": 6
     }
   ],
-  "pkgname": "com.ironhidegames.android.kingdomrush.alliance",
-  "vercode": 70005600,
-  "vername": "7.00.56",
-  "publisher": "Ironhide Games",
-  "s1": [
-    512,
-    1024,
-    2048
-  ],
-  "s2": [
-    2048,
-    4096,
-    8192
-  ],
-  "s3": 4096,
-  "extra": 0,
-  "install": 2,
-  "mod_tvc": 1,
-  "source": 4,
-  "tags": [
-    "中文",
-    "塔防",
-    "付费版"
-  ],
-  "downloads": [
-    {
-      "host": "网盘分享：塔防分组",
-      "url": "https://share.feijipan.com/s/QMHuh4gc",
-      "var": false
-    }
-  ]
+  "s1": [512, 1024, 2048],
+  "s2": [2048, 4096, 8192],
+  "s3": 4096
 }
