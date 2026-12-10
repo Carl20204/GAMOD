@@ -1,5 +1,5 @@
 {
-  "time": 1796054400008,
+  "time": 1796054400018,
   "label": "绝对魔权",
   "pkgname": "com.playdigious.absolum",
   "publisher": "playdigious",
@@ -30,7 +30,7 @@
       "name": "上帝模式",
       "pkgname": "com.playdigious.absolum.gm64",
       "targetvc":"*",
-      "vercode": 1
+      "vercode": 2
     }
   ],
   "s1": [512, 1024, 2048],
