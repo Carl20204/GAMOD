@@ -609,9 +609,9 @@
 	{
 		"group": 9,
 		"label": "星露谷物语",
-		"mtime": 1794153600000,
+		"mtime": 1796889597717,
 		"pkg": "com.chucklefish.stardewvalley",
-		"time": 1790784000037
+		"time": 1790784000097
 	},
 	{
 		"label": "不算英雄",
@@ -1753,6 +1753,13 @@
 		"mtime": 1787490627044
 	},
 	{
+		"group": 6,
+		"label": "绝对魔权",
+		"mtime": 1796889597717,
+		"pkg": "com.playdigious.absolum",
+		"time": 1796054400007
+	},
+	{
 		"label": "莫塔守山人",
 		"mtime": 1758067200000,
 		"pkg": "com.playdigious.childrenofmorta",
@@ -1826,9 +1833,9 @@
 	{
 		"group": 3,
 		"label": "怒之铁拳4",
-		"mtime": 1727654400000,
+		"mtime": 1796889597717,
 		"pkg": "com.playdigious.sor4",
-		"time": 1721606400000
+		"time": 1790784000007
 	},
 	{
 		"label": "弓箭大师",
@@ -2552,5 +2559,5 @@
 		"mtime": 1796428800007
 	}
 	],
-	"time": 1796731692299
+	"time": 1796889597717
 }

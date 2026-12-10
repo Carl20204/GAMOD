@@ -1,13 +1,13 @@
 {
-  "time": 1790784000038,
+  "time": 1790784000098,
   "label": "星露谷物语",
   "pkgname": "com.chucklefish.stardewvalley",
   "vername": "1.6.15.3",
   "vercode": 245,
   "publisher": "ConcernedApe",
   "gms":1,
-  "install":1,
   "source":4,
+  "install":2,
   "mod_tvc":1,
   "extra":0,
   "signmd5":"6A33E31F7F9DB114C0EEB326624F307E",
@@ -31,7 +31,7 @@
       "name": "上帝模式",
       "pkgname": "com.chucklefish.stardewvalley.gm64",
       "targetvc":"*",
-      "vercode": 6
+      "vercode": 8
     }
   ],
 

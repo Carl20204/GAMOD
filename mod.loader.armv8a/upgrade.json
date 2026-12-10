@@ -1,16 +1,16 @@
 {
-  "vername": "3.0.6",
+  "vername": "3.0.7",
   "urls": [
     "https://github.com/Carl20204/GAMOD/raw/master/mod.loader.armv8a.apk"
   ],
-  "vercode": 306,
+  "vercode": 307,
   "min_sdk_version": 24,
   "target_sdk_version": 29,
-  "md5": "7D67CB9679A1D7C736767E3C4DF9CA55",
-  "size": 4209607,
+  "md5": "EB4117CC5881DF03B7892BE0BD7A3E36",
+  "size": 4210044,
   "logs": {
-    "en": "新增实验室功能：无卡模式\n\n修复Github代理下载MOD异常问题\n\n支持lineageOS安卓17\n\nUI优化\n\n网络连接优化，更换Github代理\n\n缓存管理优化\n\n镜像安装模式优化",
-    "zh": "新增实验室功能：无卡模式\n\n修复Github代理下载MOD异常问题\n\n支持lineageOS安卓17\n\nUI优化\n\n网络连接优化，更换Github代理\n\n缓存管理优化\n\n镜像安装模式优化"
+    "en": "修复《绝对魔权》《怒之铁拳4》等游戏运行闪退问题\n\n修复游戏备份/还原偶发的卡死问题",
+    "zh": "修复《绝对魔权》《怒之铁拳4》等游戏运行闪退问题\n\n修复游戏备份/还原偶发的卡死问题"
   },
   "i": false
 }
