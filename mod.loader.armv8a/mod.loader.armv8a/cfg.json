@@ -367,9 +367,9 @@
 	},
 	{
 		"label": "战锤幸存者",
-		"mtime": 1797004800009,
+		"mtime": 1797069247138,
 		"pkg": "com.AurochDigital.WarhammerSurvivors",
-		"time": 1797004800009
+		"time": 1797004800017
 	},
 	{
 		"group": 3,
@@ -1244,9 +1244,9 @@
 	{
 		"group": 6,
 		"label": "王国保卫战6：新启程",
-		"mtime": 1797004800009,
+		"mtime": 1797069247138,
 		"pkg": "com.ironhidegames.android.kingdomrush6.genesis",
-		"time": 1797004800009
+		"time": 1797004800007
 	},
 	{
 		"label": "王国保卫战2：前线",
@@ -2565,5 +2565,5 @@
 		"mtime": 1796947200007
 	}
 	],
-	"time": 1797050367639
+	"time": 1797069247138
 }

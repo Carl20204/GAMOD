@@ -1,5 +1,5 @@
 {
-  "time": 1797004800009,
+  "time": 1797004800008,
   "label": "王国保卫战6：新启程",
   "pkgname": "com.ironhidegames.android.kingdomrush6.genesis",
   "vername": "3.00.014",
@@ -31,7 +31,8 @@
       "name": "上帝模式",
       "pkgname": "com.ironhidegames.android.kingdomrush6.genesis.gm64",
       "targetvc":"*",
-      "vercode": 2
+      "sandbox":3005,
+      "vercode": 3
     }
   ],
   "s1": [512, 1024, 2048],

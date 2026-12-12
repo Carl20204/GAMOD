@@ -1,5 +1,5 @@
 {
-  "time": 1797004800009,
+  "time": 1797004800018,
   "label": "战锤幸存者",
   "pkgname": "com.AurochDigital.WarhammerSurvivors",
   "vername": "3.0.1",
@@ -30,8 +30,8 @@
       "name": "上帝模式",
       "pkgname": "com.AurochDigital.WarhammerSurvivors.gm64",
       "targetvc":"*",
-      "sandbox": 3003,
-      "vercode": 1
+      "sandbox": 3005,
+      "vercode": 2
     }
   ],
   "s1": [512, 1024, 2048],
