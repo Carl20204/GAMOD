@@ -1,10 +1,10 @@
 {
-  "time": 1792771200008,
+  "time": 1798012800008,
   "label": "成长城堡：塔防",
   "pkgname": "com.raongames.growcastle",
   "publisher": "RAON GAMES",
-  "vername": "1.51.7",
-  "vercode": 454,
+  "vername": "1.51.12",
+  "vercode": 459,
   "gms":1,
   "install":2,
   "source":1,
@@ -30,7 +30,7 @@
       "name": "上帝模式",
       "pkgname": "com.raongames.growcastle.gm64",
       "targetvc":"*",
-      "vercode": 8
+      "vercode": 9
     }
   ],
   "s1": [512, 1024, 2048],
