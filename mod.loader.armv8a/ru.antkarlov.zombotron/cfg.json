@@ -1,10 +1,10 @@
 {
-  "time": 1788220800009,
+  "time": 1798012800008,
   "label": "僵尸洞穴：重启",
   "pkgname": "ru.antkarlov.zombotron",
   "publisher": "Ant.Karlov Games",
-  "vername": "1.4.13",
-  "vercode": 143,
+  "vername": "1.5.1",
+  "vercode": 146,
   "gms":2,
   "install":2,
   "source":1,
@@ -30,7 +30,7 @@
       "name": "上帝模式",
       "pkgname": "ru.antkarlov.zombotron.gm64",
       "targetvc":"*",
-      "vercode": 2
+      "vercode": 3
     }
   ],
   "s1": [512, 1024, 2048],
