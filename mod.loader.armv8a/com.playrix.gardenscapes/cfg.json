@@ -1,10 +1,10 @@
 {
-  "time": 1795881600008,
+  "time": 1798012800008,
   "label": "梦幻花园",
   "pkgname": "com.playrix.gardenscapes",
   "publisher": "Playrix",
-  "vername": "10.1.0",
-  "vercode": 110100,
+  "vername": "10.1.5",
+  "vercode": 110151,
   "gms":1,
   "install":2,
   "mod_tvc":2,
@@ -29,8 +29,8 @@
     {
       "name": "休闲模式",
       "pkgname": "com.playrix.gardenscapes.gm64",
-      "targetvc":"110100",
-      "vercode": 38
+      "targetvc":"110151",
+      "vercode": 39
     }
   ],
   "s1": [512, 1024, 2048],
