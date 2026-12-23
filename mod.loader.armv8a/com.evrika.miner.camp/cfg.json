@@ -1,11 +1,11 @@
 {
-  "time": 1788220800008,
+  "time": 1798012800008,
   "label": "矿石工艺：兽人采矿营地",
   "pkgname": "com.evrika.miner.camp",
-  "vername": "1.11",
-  "vercode": 139,
+  "vername": "2.3",
+  "vercode": 151,
   "publisher": "Evrika Games LLC",
-  "gms":2,
+  "gms":1,
   "install":2,
   "source":1,
   "mod_tvc":1,
@@ -30,7 +30,7 @@
       "name": "上帝模式",
       "pkgname": "com.evrika.miner.camp.gm64",
       "targetvc":"*",
-      "vercode": 2
+      "vercode": 3
     }
   ],
   "s1": [512, 1024, 2048],
