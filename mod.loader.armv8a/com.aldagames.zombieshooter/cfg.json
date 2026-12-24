@@ -1,9 +1,9 @@
 {
-  "time": 1789084800008,
+  "time": 1797753600008,
   "label": "步行僵尸2",
   "pkgname": "com.aldagames.zombieshooter",
-  "vername": "3.60.0",
-  "vercode": 220,
+  "vername": "3.64.0",
+  "vercode": 227,
   "publisher": "Alda Games",
   "gms":1,
   "install":2,
@@ -31,7 +31,7 @@
       "name": "上帝模式",
       "pkgname": "com.aldagames.zombieshooter.gm64",
       "targetvc":"*",
-      "vercode": 9
+      "vercode": 10
     }
   ],
   "s1": [512, 1024, 2048],
