@@ -1,10 +1,10 @@
 {
-  "time": 1792771200008,
+  "time": 1798012800008,
   "label": "蛇蛇贪吃",
   "pkgname": "com.habby.sssnaker",
   "publisher": "Habby",
-  "vername": "1.55.9",
-  "vercode": 1792489926,
+  "vername": "1.58.9",
+  "vercode": 1797673840,
   "gms":1,
   "install":2,
   "source":1,
@@ -30,7 +30,7 @@
       "name": "上帝模式",
       "pkgname": "com.habby.sssnaker.gm64",
       "targetvc":"*",
-      "vercode": 9
+      "vercode": 10
     }
   ],
   "s1": [512, 1024, 2048],
