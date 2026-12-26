@@ -1,10 +1,10 @@
 {
-  "time": 1793462400008,
+  "time": 1798185600008,
   "label": "无尽漫游",
   "pkgname": "com.FirstPickStudios.EndlessWander",
   "publisher": "First Pick Studios",
-  "vername": "4.2.6",
-  "vercode": 421,
+  "vername": "4.3.12",
+  "vercode": 435,
   "gms":2,
   "install":2,
   "source":1,
@@ -31,7 +31,7 @@
       "name": "上帝模式",
       "pkgname": "com.FirstPickStudios.EndlessWander.gm64",
       "targetvc":"*",
-      "vercode": 8
+      "vercode": 9
     }
   ],
   "s1": [512, 1024, 2048],
