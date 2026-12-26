@@ -1,53 +1,39 @@
 {
-  "gms": 1,
-  "info": "一场 1980 年代风格的冒险\u003cbr\u003e\u003cbr\u003e踏上风格独特的复古冒险旅程，与霍珀及其友人一起在霍金斯实验室和“颠倒世界”完成刺激任务，获取各类收藏品。 \u003cbr\u003e\u003cbr\u003e• 时间又回到 1984 年。在这款动作冒险游戏中，和主角们一起重温旧日精彩。\u003cbr\u003e\u003cbr\u003e• 探索霍金斯及其周边地区，勘查幽暗密林和霍金斯实验室等热门地点，发现前所未见的酷炫领域！\u003cbr\u003e\u003cbr\u003e• 每个角色都有独一无二的技能，利用它们破解谜题吧！\u003cbr\u003e卢卡斯的运动弹弓可以钉住任何物体，南茜有一整套球棒可以尽情挥舞。\u003cbr\u003e\u003cbr\u003e• 集齐所有华夫饼和地精，可能会解锁意想不到的惊喜。",
+  "time": 1797753600008,
   "label": "怪奇物语：1984",
-  "time": 1772755200008,
-  "lastProm": 0,
-  "lastRec": 0,
-  "mod": true,
-  "mods": [
-    {
-      "descs": [
-        "【自动激活】免网飞会员验证",
-        "【可选菜单】增伤、无敌、硬币、钥匙等"
-      ],
-      "name": "上帝模式",
-      "pkgname": "com.netflix.NGP.StrangerThings.gm64",
-      "sandbox": 155,
-      "targetvc": "*",
-      "vercode": 3
-    }
-  ],
   "pkgname": "com.netflix.NGP.StrangerThings",
-  "vercode": 261010701,
-  "vername": "1.0.605",
   "publisher": "Netflix",
-  "s1": [
-    512,
-    1024,
-    2048
-  ],
-  "s2": [
-    2048,
-    4096,
-    8192
-  ],
-  "s3": 4096,
-  "extra": 0,
-  "install": 2,
-  "mod_tvc": 1,
-  "source": 1,
-  "tags": [
-    "中文",
-    "角色扮演",
-    "付费会员版"
-  ],
+  "vername": "1.0.607",
+  "vercode": 261120101,
+  "gms":1,
+  "install":2,
+  "source":1,
+  "extra":0,
+  "mod_tvc":1,
+  "tags": ["中文","角色扮演","付费会员版"],
+  "mod": true,
+  "info": "Netflix会员独享<br><br>一场 1980 年代风格的冒险，塞尔达类型动作解密RPG<br><br>踏上风格独特的复古冒险旅程，与霍珀及其友人一起在霍金斯实验室和“颠倒世界”完成刺激任务，获取各类收藏品。 <br><br>• 时间又回到 1984 年。在这款动作冒险游戏中，和主角们一起重温旧日精彩。<br><br>• 探索霍金斯及其周边地区，勘查幽暗密林和霍金斯实验室等热门地点，发现前所未见的酷炫领域！<br><br>• 每个角色都有独一无二的技能，利用它们破解谜题吧！<br>卢卡斯的运动弹弓可以钉住任何物体，南茜有一整套球棒可以尽情挥舞。<br><br>• 集齐所有华夫饼和地精，可能会解锁意想不到的惊喜。",
+  "faqs": {
+    "<font color=\"#ff\">MOD功能介绍</font>": "【自动激活】免网飞会员验证<br><br>【可选菜单】增伤、无敌、硬币、钥匙等"
+  },
   "downloads": [
     {
-      "host": "网盘分享【角色扮演】",
-      "url": "https://share.feijipan.com/s/QMHuh4gc",
-      "var": false
+      "host": "夸克网盘：角色扮演",
+      "url": "https://pan.quark.cn/s/13953f88ad16"
+    },{
+      "host": "小飞机网盘：角色扮演",
+      "url": "https://share.feijipan.com/s/QMHuh4gc"
     }
-  ]
+  ],
+  "mods": [
+    {
+      "name": "上帝模式",
+      "pkgname": "com.netflix.NGP.StrangerThings.gm64",
+      "targetvc":"*",
+      "vercode": 4
+    }
+  ],
+  "s1": [512, 1024, 2048],
+  "s2": [2048, 4096, 8192],
+  "s3": 4096
 }
