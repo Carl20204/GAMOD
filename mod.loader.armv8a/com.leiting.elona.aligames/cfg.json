@@ -1,5 +1,5 @@
 {
-  "time": 1798156800008,
+  "time": 1798329600008,
   "label": "伊洛纳",
   "pkgname": "com.leiting.elona.aligames",
   "publisher": "雷霆",
@@ -21,7 +21,7 @@
       ],
       "pkgname": "com.leiting.elona.aligames.gm64",
       "targetvc":"*",
-      "vercode": 20
+      "vercode": 21
     }
   ]
 }
