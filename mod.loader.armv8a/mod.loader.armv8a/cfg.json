@@ -915,6 +915,12 @@
 	{
 		"group": 3,
 		"label": "黎明前20分钟",
+		"mtime": 1798337872068,
+		"pkg": "com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp",
+		"time": 1798185600007
+	},
+	{
+		"label": "黎明前20分钟：付费版",
 		"mtime": 1787907006837,
 		"pkg": "com.Flanne.MinutesTillDawn.roguelike.shooting.gp",
 		"time": 1787875200007
@@ -1326,6 +1332,12 @@
 		"mtime": 1749859200000,
 		"pkg": "com.LanPiaoPiao.PlantsVsZombiesRH",
 		"time": 1749859200000
+	},
+	{
+		"label": "伊洛纳",
+		"pkg": "com.ltgames.elona",
+		"time": 1796947200007,
+		"mtime": 1796947200007
 	},
 	{
 		"label": "伊洛纳：官服",
@@ -2563,13 +2575,7 @@
 		"mtime": 1767571200000,
 		"pkg": "zombie.survival.dead.shooting",
 		"time": 1764028800000
-	},
-	{
-		"label": "伊洛纳",
-		"pkg": "com.ltgames.elona",
-		"time": 1796947200007,
-		"mtime": 1796947200007
 	}
 	],
-	"time": 1798274930449
+	"time": 1798337872068
 }
