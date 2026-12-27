@@ -1,5 +1,5 @@
 {
-  "time": 1797436800008,
+  "time": 1797436800018,
   "label": "空洞骑士：丝之歌",
   "pkgname": "com.TeamCherry.HollowKnightSilksong",
   "vername": "1.1.0.0",
@@ -29,7 +29,7 @@
       "name": "上帝模式",
       "pkgname": "com.TeamCherry.HollowKnightSilksong.gm64",
       "targetvc":"*",
-      "vercode": 1
+      "vercode": 2
     }
   ],
   "s1": [512, 1024, 2048],
