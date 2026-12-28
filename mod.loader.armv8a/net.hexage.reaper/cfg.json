@@ -1,63 +1,40 @@
 {
-  "faqs": {
-    "游戏更新建议": "中国区玩家，会翻墙，想下载安装谷歌商店原版游戏，但没有谷歌账号，建议使用如下谷歌商店替代品\u003cbr\u003e\u003cbr\u003e\u003ca href\u003dhttps://aurorastore.org\u003eAuroraStore\u003c/a\u003e，非常好用的谷歌商店替代品，官网是英文，APP支持中文，无需谷歌账号就能同步下载安装升级谷歌市场所有应用与游戏，优点是与谷歌商店实时同步，快！",
-    "中文说明": "apkpure下载的版本为英文版，网盘分享的是中文版，自己去谷歌市场或Aurora市场下载的话，请将手机系统语言更换为繁体中文，才能下载到中文版。"
-  },
-  "gms": 1,
-  "info": "【苍白的死神】这个名字应该更有名一些，十年经典，2024年底，还在更新，支持高清、最新版安卓等等\u003cbr\u003e\u003cbr\u003e网盘分享的是中文原版，谷歌市场、aurora市场下载需要切换手机繁体中文才能下载安装中文版",
+  "time": 1798185600008,
   "label": "死神",
-  "time": 1735344000008,
+  "pkgname": "net.hexage.reaper",
+  "publisher": "HEXAGE",
+  "vername": "2.1.1",
+  "vercode": 12010101,
+  "gms":2,
+  "install":2,
+  "source":1,
+  "mod_tvc":1,
+  "extra":0,
+  "tags": [ "中文", "肉鸽", "动作", "角色扮演", "付费完整版"],
+  "search": ["苍白的死神"],
+  "info": "【苍白的死神】这个名字应该更有名一些<br><br>进入充满魔法和怪物的世界。成为黑剑客，在史诗般的动作角色扮演游戏中杀死数千名敌人！<br><br>★ 免费玩开头部分<br>★ 进入充满魔法和怪物的世界！<br>★ 接受无数的任务并揭开荒野的秘密<br>★ 用你选择的技能升级你的角色<br>★ 数百种可供装备的剑、盔甲和配件<br>★ 博弈各方并做出自己的决定<br>★ Google Play 成就、排行榜和云保存<br>★ 支持HID游戏控制器<br>★ 人类制造<br><br>应用内购买<br><br>角色等级 10 级以下，游戏免费。没有微交易！如果您喜欢该游戏，可以升级到高级版。",
+  "faqs": {
+    "<font color=\"#ff\">MOD功能介绍</font>":  "【可选菜单】解锁付费内容，战斗时加血、加护甲，加速，加掉率、加格挡，加暴击"
+  },
+  "downloads": [
+    {
+      "host": "夸克网盘：角色扮演",
+      "url": "https://pan.quark.cn/s/13953f88ad16"
+    },{
+      "host": "小飞机网盘：角色扮演",
+      "url": "https://share.feijipan.com/s/QMHuh4gc"
+    }
+  ],
   "mod": true,
   "mods": [
     {
-      "descs": [
-        "可选菜单：战斗强化、付费解锁等"
-      ],
       "name": "上帝模式",
       "pkgname": "net.hexage.reaper.gm64",
-      "targetvc": "*",
-      "vercode": 1
+      "targetvc":"*",
+      "vercode": 2
     }
   ],
-  "pkgname": "net.hexage.reaper",
-  "vercode": 12000201,
-  "vername": "2.0.2",
-  "publisher": "HEXAGE",
-  "s1": [
-    256,
-    512,
-    1024
-  ],
-  "s2": [
-    1024,
-    2048,
-    4096
-  ],
-  "s3": 1536,
-  "search": [
-    "苍白的死神"
-  ],
-  "tags": [
-    "中文",
-    "肉鸽",
-    "动作",
-    "经典"
-  ],
-  "downloads": [
-    {
-      "host": "网盘分享",
-      "url": "https://share.feijipan.com/s/PuURFwt8",
-      "var": false
-    },
-    {
-      "host": "网盘分享",
-      "url": "https://share.feijipan.com/s/fPBzg9Hw",
-      "var": false
-    },
-    {
-      "host": "翻墙｜下载页",
-      "url": "https://apkpure.net/cn/reaper/net.hexage.reaper",
-      "var": true
-    }
-  ]
+  "s1": [512, 1024, 2048],
+  "s2": [2048, 4096, 8192],
+  "s3": 4096
 }
